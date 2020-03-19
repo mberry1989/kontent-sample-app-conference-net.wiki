@@ -73,15 +73,15 @@ The Video ID is _q7LzVyqO8Es_
 Below are steps to create a minimal version of the Konference project demonstrating one conference held at a single location, with one agenda, one agenda item, and one speaker who is giving a single presentation.
 
 ### Steps
-Create a...
+Create a(n)...
 
 1. _Location_ taxonomy term
 2. _Home_ content item
 3. _Venue_ content item and add it to _Home_ from step 2
 4. _Agenda Block_ item
-5. _Agenda_ item and add it to the _Agenda Block_ from step 4
-6. _Agenda Item_ and add it to the _Agenda_ from step 5
-7. _Speaker_ and add it to the _Agenda Item_ from step 6
-8. _Presentation_ and add it to the _Agenda Item_ from step 6
+5. _Agenda_ content item and add it to the _Agenda Block_ from step 4
+6. _Agenda Item_ content item and add it to the _Agenda_ from step 5
+7. _Speaker_ content item and add it to the _Agenda Item_ from step 6
+8. _Presentation_ content item and add it to the _Agenda Item_ from step 6
 9. Publish the content items
 10. Follow the instructions in the [project ReadMe](https://github.com/kentico-michaelb/kontent-sample-app-conference-net#connecting-to-your-project-manually).
