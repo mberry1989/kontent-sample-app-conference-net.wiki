@@ -84,4 +84,4 @@ Create a(n)...
 7. _Speaker_ content item and add it to the _Agenda Item_ from step 6
 8. _Presentation_ content item and add it to the _Agenda Item_ from step 6
 9. Publish the content items
-10. Follow the instructions in the [Connecting to your project manually](https://github.com/kentico-michaelb/kontent-sample-app-conference-net#connecting-to-your-project-manually) in the ReadMe.
+10. Follow the instructions in the [Connecting to your project manually](https://github.com/kentico-michaelb/kontent-sample-app-conference-net#connecting-to-your-project-manually) section of the ReadMe.
