@@ -57,6 +57,8 @@ The Hubspot form can be added as a linked item to a _Registration_ content item 
 ## Tweets
 Tweets can be added to Rich Text Elements using the guidance provided in the Kentico Kontent documentation [here].(https://docs.kontent.ai/tutorials/write-and-collaborate/structure-your-content/inserting-tweets-into-blog-posts)
 
+An example of a Tweet can be found on the Petr Palas speaker biography here: https://konnections.herokuapp.com/Denver/Speakers/petr_palas
+
 ## YouTube videos
 The _Video ID_ element in a _YouTube_ content item can be found by:
 1. Visiting https://www.youtube.com/
@@ -66,6 +68,9 @@ The _Video ID_ element in a _YouTube_ content item can be found by:
 > https://youtu.be/q7LzVyqO8Es
 
 The Video ID is _q7LzVyqO8Es_
+
+An example of a YouTube recording can be found on an agenda item here: 
+https://konnections.herokuapp.com/Denver/Agenda/the-true-power-of-headless-cms-is-in-its-marriage-with-iot
 
 ***
 # Using the "Minimal" copy
